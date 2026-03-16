@@ -272,3 +272,25 @@ color:white;
 background:#1e293b;
 color:white;
 }
+
+@media (max-width:768px){
+
+.navbar{
+display:none;
+}
+
+}
+
+.mobile-contact{
+display:none;
+}
+
+@media (max-width:768px){
+
+.mobile-contact{
+display:block;
+color:white;
+text-decoration:none;
+}
+
+}
